@@ -20,7 +20,7 @@ A messaging and coin transfer platform built on a simple blockchain with Proof-o
 
 The block's validator receives the fees and message charges. Initialisation transactions are free.
 
-Nodes talk to each other over TCP, and the client uses HTTP/JSON. Signed blocks and mutual TLS are planned as optional extensions. See [ARCHITECTURE.md](ARCHITECTURE.md) for the full design.
+Nodes talk to each other over TCP, and the client uses HTTP/JSON. Signed blocks and mutual TLS are planned as optional extensions. See [ARCHITECTURE.md](ARCHITECTURE.md) for the full design and [WORK_SPLIT.md](WORK_SPLIT.md) for who builds what.
 
 ## Structure
 

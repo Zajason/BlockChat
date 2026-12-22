@@ -73,6 +73,17 @@ The validator is chosen by a lottery weighted by stake. All nodes get the same r
 
 A block is valid if the validator is the one selected, `previous_hash` matches the previous block, `current_hash` matches the contents, and every transaction is valid when checked in order.
 
+## Coin amounts
+
+All amounts are stored as integers (`int64`) in hundredths of a BCC, so 1 BCC = 100 units. Floats are never used: rounding errors could make nodes disagree on balances or hashes.
+
+- Transfers and stakes must be whole BCC, so the 3% fee is always exact: `fee = amount * 3 / 100`.
+- Messages cost 100 units per character.
+- Each whole staked BCC is one lottery ticket.
+- The client takes amounts in BCC and shows balances with two decimals.
+
+Example: sending 9 BCC is stored as 900 units with a fee of 27, so the sender pays 927 units (9.27 BCC).
+
 ## State and transaction pool
 
 - Each account has a balance, a stake and a nonce. Staked coins cannot be spent.
