@@ -1,0 +1,10 @@
+9 [N4-001] The galactic guide needs a reboot.
+5 [N4-002] A confused alien needs a reboot.
+9 [N4-003] My towel has lost its socks.
+9 [N4-004] A gloomy robot is mildly confused.
+1 [N4-005] The universe is on strike.
+2 [N4-006] The cosmic kettle needs a holiday.
+1 [N4-007] The universe is rather unhelpful.
+1 [N4-008] The tea machine is mildly confused.
+9 [N4-009] The spaceship is on strike.
+5 [N4-010] A gloomy robot has lost its socks.

@@ -1,0 +1,20 @@
+0 [N2-001] A moon librarian demands an explanation, and the entire galaxy is waiting for a very detailed explanation.
+1 [N2-002] The galactic guide has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+0 [N2-003] The cosmic accountant demands an explanation, and the entire galaxy is waiting for a very detailed explanation.
+4 [N2-004] The galactic guide needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+3 [N2-005] The space cafe needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+3 [N2-006] The galactic guide has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+0 [N2-007] The starship clock needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+0 [N2-008] The cosmic accountant is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+0 [N2-009] A gloomy robot refuses to make tea, and the entire galaxy is waiting for a very detailed explanation.
+3 [N2-010] A tiny planet is mildly confused, and the entire galaxy is waiting for a very detailed explanation.
+0 [N2-011] A moon librarian is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+1 [N2-012] The tea machine is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+4 [N2-013] A lonely asteroid demands an explanation, and the entire galaxy is waiting for a very detailed explanation.
+4 [N2-014] The improbability meter is on strike, and the entire galaxy is waiting for a very detailed explanation.
+0 [N2-015] The universe has found a paradox, and the entire galaxy is waiting for a very detailed explanation.
+0 [N2-016] The galactic map is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+1 [N2-017] The alien bus is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+0 [N2-018] The space cafe is mildly confused, and the entire galaxy is waiting for a very detailed explanation.
+1 [N2-019] A moon librarian has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+1 [N2-020] My towel is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.

@@ -1,0 +1,20 @@
+2 [N4-001] The cosmic toaster is on strike, and the entire galaxy is waiting for a very detailed explanation.
+3 [N4-002] A tiny planet has missed the bus, and the entire galaxy is waiting for a very detailed explanation.
+3 [N4-003] The cosmic toaster is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+3 [N4-004] A moon librarian needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+0 [N4-005] A passing comet is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+2 [N4-006] A passing comet has found a paradox, and the entire galaxy is waiting for a very detailed explanation.
+0 [N4-007] The space elevator has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+0 [N4-008] A lonely asteroid refuses to make tea, and the entire galaxy is waiting for a very detailed explanation.
+2 [N4-009] My towel needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+2 [N4-010] The spaceship demands an explanation, and the entire galaxy is waiting for a very detailed explanation.
+2 [N4-011] A confused alien is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+1 [N4-012] A passing comet has misplaced Tuesday, and the entire galaxy is waiting for a very detailed explanation.
+3 [N4-013] The cosmic accountant is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+1 [N4-014] The space cafe refuses to make tea, and the entire galaxy is waiting for a very detailed explanation.
+0 [N4-015] The universe is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+1 [N4-016] The galactic guide is on strike, and the entire galaxy is waiting for a very detailed explanation.
+1 [N4-017] A passing comet needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+2 [N4-018] A lonely asteroid demands an explanation, and the entire galaxy is waiting for a very detailed explanation.
+0 [N4-019] A lonely asteroid demands an explanation, and the entire galaxy is waiting for a very detailed explanation.
+1 [N4-020] A tiny planet needs a holiday, and the entire galaxy is waiting for a very detailed explanation.

@@ -1,0 +1,10 @@
+9 [N0-001] The galactic map is on strike.
+2 [N0-002] A tiny planet has found a paradox.
+4 [N0-003] My towel has misplaced Tuesday.
+6 [N0-004] My towel refuses to make tea.
+9 [N0-005] A tiny planet is on strike.
+4 [N0-006] My towel needs a reboot.
+2 [N0-007] The galactic guide needs a reboot.
+1 [N0-008] A tiny planet is on strike.
+2 [N0-009] My towel demands an explanation.
+6 [N0-010] My towel is on strike.

@@ -1,0 +1,20 @@
+1 [N0-001] My towel is mildly confused.
+3 [N0-002] A tiny planet has found a paradox.
+2 [N0-003] The spaceship is out of biscuits.
+1 [N0-004] The space elevator is on strike.
+1 [N0-005] The cosmic toaster needs a reboot.
+4 [N0-006] My towel demands an explanation.
+1 [N0-007] My towel has found a paradox.
+2 [N0-008] A tiny planet is on strike.
+1 [N0-009] The alien bus needs a holiday.
+2 [N0-010] The galactic guide needs a holiday.
+4 [N0-011] A tiny planet needs a holiday.
+4 [N0-012] The cosmic toaster needs a reboot.
+3 [N0-013] The cosmic accountant is on strike.
+1 [N0-014] The tea machine is out of biscuits.
+2 [N0-015] A lonely asteroid is on strike.
+4 [N0-016] A gloomy robot is rather unhelpful.
+3 [N0-017] The spaceship is on strike.
+2 [N0-018] The tea machine is out of biscuits.
+3 [N0-019] The spaceship has lost its socks.
+1 [N0-020] The space cafe is mildly confused.

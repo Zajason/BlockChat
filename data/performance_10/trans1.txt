@@ -1,0 +1,10 @@
+8 [N1-001] The universe needs a holiday.
+0 [N1-002] The space elevator is on strike.
+2 [N1-003] My towel needs a holiday.
+7 [N1-004] The tea machine needs a reboot.
+6 [N1-005] A moon librarian is on strike.
+2 [N1-006] A tiny planet has found a paradox.
+4 [N1-007] A tiny planet refuses to make tea.
+9 [N1-008] The galactic map is on strike.
+3 [N1-009] The space cafe has found a paradox.
+3 [N1-010] A gloomy robot needs a reboot.
