@@ -1,0 +1,20 @@
+0 [N1-001] The cosmic accountant needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+3 [N1-002] The cosmic accountant is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+4 [N1-003] The starship clock has found a paradox, and the entire galaxy is waiting for a very detailed explanation.
+2 [N1-004] A tiny planet is on strike, and the entire galaxy is waiting for a very detailed explanation.
+2 [N1-005] The cosmic kettle has found a paradox, and the entire galaxy is waiting for a very detailed explanation.
+3 [N1-006] The universe has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+0 [N1-007] A confused alien has misplaced Tuesday, and the entire galaxy is waiting for a very detailed explanation.
+4 [N1-008] A confused alien has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+3 [N1-009] My towel is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+4 [N1-010] The cosmic kettle is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+3 [N1-011] A lonely asteroid has found a paradox, and the entire galaxy is waiting for a very detailed explanation.
+2 [N1-012] The space elevator refuses to make tea, and the entire galaxy is waiting for a very detailed explanation.
+3 [N1-013] The universe has misplaced Tuesday, and the entire galaxy is waiting for a very detailed explanation.
+4 [N1-014] A lonely asteroid is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+3 [N1-015] The cosmic toaster is mildly confused, and the entire galaxy is waiting for a very detailed explanation.
+0 [N1-016] The alien bus needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+2 [N1-017] A lonely asteroid is on strike, and the entire galaxy is waiting for a very detailed explanation.
+4 [N1-018] The cosmic toaster needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+4 [N1-019] The cosmic toaster refuses to make tea, and the entire galaxy is waiting for a very detailed explanation.
+4 [N1-020] The galactic map has missed the bus, and the entire galaxy is waiting for a very detailed explanation.

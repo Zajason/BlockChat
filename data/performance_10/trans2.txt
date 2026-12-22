@@ -1,0 +1,10 @@
+3 [N2-001] The space cafe is mildly confused.
+0 [N2-002] The space cafe has missed the bus.
+5 [N2-003] A moon librarian needs a reboot.
+8 [N2-004] A gloomy robot has lost its socks.
+7 [N2-005] A lonely asteroid is on strike.
+9 [N2-006] The space elevator needs a reboot.
+8 [N2-007] The spaceship is on strike.
+4 [N2-008] A gloomy robot refuses to make tea.
+4 [N2-009] My towel needs a holiday.
+9 [N2-010] My towel needs a holiday.

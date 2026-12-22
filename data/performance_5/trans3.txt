@@ -1,0 +1,20 @@
+1 [N3-001] The spaceship is out of biscuits.
+4 [N3-002] My towel has found a paradox.
+0 [N3-003] The universe needs a holiday.
+0 [N3-004] The spaceship is on strike.
+1 [N3-005] A moon librarian needs a holiday.
+4 [N3-006] The cosmic toaster needs a holiday.
+0 [N3-007] The space cafe has missed the bus.
+4 [N3-008] The cosmic toaster needs a holiday.
+4 [N3-009] The alien bus refuses to make tea.
+2 [N3-010] The alien bus is out of biscuits.
+0 [N3-011] A lonely asteroid needs a reboot.
+0 [N3-012] A lonely asteroid needs a reboot.
+2 [N3-013] The tea machine needs a holiday.
+2 [N3-014] The spaceship refuses to make tea.
+2 [N3-015] The galactic map needs a reboot.
+1 [N3-016] A passing comet needs a reboot.
+0 [N3-017] The galactic guide is on strike.
+2 [N3-018] A passing comet is on strike.
+1 [N3-019] A passing comet is on strike.
+0 [N3-020] The universe has misplaced Tuesday.

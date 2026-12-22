@@ -1,0 +1,10 @@
+3 [N9-001] The space elevator is on strike.
+4 [N9-002] A tiny planet needs a holiday.
+3 [N9-003] The spaceship needs a holiday.
+0 [N9-004] My towel has missed the bus.
+3 [N9-005] A passing comet is mildly confused.
+1 [N9-006] A passing comet needs a reboot.
+6 [N9-007] The universe is rather unhelpful.
+3 [N9-008] The galactic guide needs a holiday.
+6 [N9-009] A passing comet needs a holiday.
+6 [N9-010] A tiny planet has found a paradox.

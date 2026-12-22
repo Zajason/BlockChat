@@ -1,0 +1,20 @@
+2 [N4-001] The universe is mildly confused.
+1 [N4-002] The spaceship is on strike.
+2 [N4-003] The tea machine is out of biscuits.
+1 [N4-004] The alien bus has missed the bus.
+0 [N4-005] The cosmic toaster needs a holiday.
+2 [N4-006] A passing comet is out of biscuits.
+0 [N4-007] The spaceship refuses to make tea.
+2 [N4-008] The universe is on strike.
+2 [N4-009] A tiny planet is rather unhelpful.
+0 [N4-010] A tiny planet is rather unhelpful.
+0 [N4-011] My towel is rather unhelpful.
+3 [N4-012] The universe needs a reboot.
+0 [N4-013] The tea machine is out of biscuits.
+1 [N4-014] The spaceship has missed the bus.
+3 [N4-015] The alien bus is out of biscuits.
+1 [N4-016] The cosmic kettle needs a holiday.
+3 [N4-017] A tiny planet is out of biscuits.
+1 [N4-018] The galactic guide needs a holiday.
+2 [N4-019] The space cafe needs a holiday.
+2 [N4-020] The galactic map needs a holiday.

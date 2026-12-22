@@ -1,0 +1,10 @@
+6 [N8-001] A gloomy robot needs a holiday.
+6 [N8-002] A lonely asteroid is on strike.
+4 [N8-003] The alien bus is out of biscuits.
+2 [N8-004] A tiny planet refuses to make tea.
+6 [N8-005] The space elevator needs a holiday.
+6 [N8-006] The space elevator is on strike.
+2 [N8-007] A confused alien needs a reboot.
+4 [N8-008] The space cafe needs a holiday.
+9 [N8-009] The universe refuses to make tea.
+0 [N8-010] A gloomy robot is mildly confused.

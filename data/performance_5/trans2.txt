@@ -1,0 +1,20 @@
+0 [N2-001] The cosmic toaster is on strike.
+1 [N2-002] The alien bus is mildly confused.
+1 [N2-003] The spaceship is rather unhelpful.
+4 [N2-004] The space cafe is mildly confused.
+3 [N2-005] The starship clock needs a reboot.
+1 [N2-006] A lonely asteroid needs a reboot.
+3 [N2-007] The universe is mildly confused.
+0 [N2-008] A tiny planet is on strike.
+0 [N2-009] The cosmic accountant is on strike.
+3 [N2-010] The space cafe needs a holiday.
+3 [N2-011] My towel has misplaced Tuesday.
+1 [N2-012] The alien bus is on strike.
+3 [N2-013] A tiny planet is out of biscuits.
+4 [N2-014] The space cafe is out of biscuits.
+4 [N2-015] The spaceship needs a holiday.
+3 [N2-016] The spaceship is out of biscuits.
+1 [N2-017] The tea machine is mildly confused.
+3 [N2-018] The tea machine is mildly confused.
+4 [N2-019] The universe has found a paradox.
+4 [N2-020] The space cafe has lost its socks.

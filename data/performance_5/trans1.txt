@@ -1,0 +1,20 @@
+0 [N1-001] The space cafe needs a reboot.
+3 [N1-002] The cosmic toaster is on strike.
+3 [N1-003] The cosmic accountant is on strike.
+0 [N1-004] The tea machine needs a reboot.
+4 [N1-005] The alien bus is mildly confused.
+0 [N1-006] The space cafe is mildly confused.
+0 [N1-007] The alien bus is out of biscuits.
+3 [N1-008] The universe refuses to make tea.
+3 [N1-009] The alien bus is rather unhelpful.
+2 [N1-010] The galactic guide needs a reboot.
+0 [N1-011] My towel has missed the bus.
+2 [N1-012] The tea machine needs a holiday.
+3 [N1-013] My towel is rather unhelpful.
+2 [N1-014] The universe needs a holiday.
+0 [N1-015] The space cafe is mildly confused.
+3 [N1-016] A passing comet needs a reboot.
+3 [N1-017] The spaceship is rather unhelpful.
+3 [N1-018] The space cafe needs a reboot.
+2 [N1-019] The space elevator needs a holiday.
+3 [N1-020] A lonely asteroid is on strike.

@@ -1,0 +1,10 @@
+8 [N5-001] The alien bus is out of biscuits.
+7 [N5-002] The alien bus needs a holiday.
+0 [N5-003] The spaceship refuses to make tea.
+1 [N5-004] The universe is rather unhelpful.
+2 [N5-005] The alien bus has missed the bus.
+0 [N5-006] The universe refuses to make tea.
+6 [N5-007] The alien bus has found a paradox.
+9 [N5-008] The spaceship needs a holiday.
+7 [N5-009] The spaceship has missed the bus.
+0 [N5-010] A gloomy robot has missed the bus.

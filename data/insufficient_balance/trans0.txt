@@ -1,0 +1,20 @@
+4 [N0-001] The tea machine has misplaced Tuesday, and the entire galaxy is waiting for a very detailed explanation.
+3 [N0-002] A lonely asteroid is on strike, and the entire galaxy is waiting for a very detailed explanation.
+4 [N0-003] A moon librarian needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+2 [N0-004] The galactic guide needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+3 [N0-005] A passing comet is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+3 [N0-006] The tea machine needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+2 [N0-007] The alien bus needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+1 [N0-008] The improbability meter is mildly confused, and the entire galaxy is waiting for a very detailed explanation.
+3 [N0-009] The cosmic toaster has missed the bus, and the entire galaxy is waiting for a very detailed explanation.
+1 [N0-010] A gloomy robot refuses to make tea, and the entire galaxy is waiting for a very detailed explanation.
+2 [N0-011] The starship clock has found a paradox, and the entire galaxy is waiting for a very detailed explanation.
+2 [N0-012] The galactic map has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+4 [N0-013] The space elevator has missed the bus, and the entire galaxy is waiting for a very detailed explanation.
+4 [N0-014] The space elevator needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+2 [N0-015] The space elevator is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+1 [N0-016] The cosmic accountant is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+4 [N0-017] My towel has missed the bus, and the entire galaxy is waiting for a very detailed explanation.
+3 [N0-018] The starship clock is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+2 [N0-019] The galactic guide is mildly confused, and the entire galaxy is waiting for a very detailed explanation.
+3 [N0-020] The space elevator needs a holiday, and the entire galaxy is waiting for a very detailed explanation.

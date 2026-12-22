@@ -1,0 +1,20 @@
+4 [N3-001] A confused alien is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+2 [N3-002] The cosmic toaster is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+0 [N3-003] The space cafe has missed the bus, and the entire galaxy is waiting for a very detailed explanation.
+4 [N3-004] The galactic guide demands an explanation, and the entire galaxy is waiting for a very detailed explanation.
+4 [N3-005] A moon librarian needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+4 [N3-006] A tiny planet has missed the bus, and the entire galaxy is waiting for a very detailed explanation.
+2 [N3-007] The cosmic toaster has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+4 [N3-008] The tea machine needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+4 [N3-009] The space elevator needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+1 [N3-010] The tea machine has missed the bus, and the entire galaxy is waiting for a very detailed explanation.
+4 [N3-011] A lonely asteroid needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+1 [N3-012] The alien bus has misplaced Tuesday, and the entire galaxy is waiting for a very detailed explanation.
+1 [N3-013] The improbability meter needs a holiday, and the entire galaxy is waiting for a very detailed explanation.
+4 [N3-014] The cosmic kettle needs a reboot, and the entire galaxy is waiting for a very detailed explanation.
+1 [N3-015] The space cafe demands an explanation, and the entire galaxy is waiting for a very detailed explanation.
+0 [N3-016] A moon librarian is out of biscuits, and the entire galaxy is waiting for a very detailed explanation.
+0 [N3-017] A passing comet has lost its socks, and the entire galaxy is waiting for a very detailed explanation.
+4 [N3-018] The cosmic kettle is rather unhelpful, and the entire galaxy is waiting for a very detailed explanation.
+1 [N3-019] The galactic guide has found a paradox, and the entire galaxy is waiting for a very detailed explanation.
+2 [N3-020] The tea machine has found a paradox, and the entire galaxy is waiting for a very detailed explanation.

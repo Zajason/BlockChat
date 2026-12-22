@@ -1,0 +1,10 @@
+4 [N3-001] The alien bus has found a paradox.
+0 [N3-002] A confused alien needs a holiday.
+1 [N3-003] The space cafe is rather unhelpful.
+9 [N3-004] A gloomy robot is out of biscuits.
+5 [N3-005] A tiny planet has missed the bus.
+6 [N3-006] A tiny planet is rather unhelpful.
+5 [N3-007] The space cafe is out of biscuits.
+2 [N3-008] The space elevator needs a holiday.
+5 [N3-009] A passing comet needs a reboot.
+6 [N3-010] The tea machine has missed the bus.
